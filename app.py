@@ -92,7 +92,7 @@ elif menu == "About Us":
     st.write("Project: E-CELL Virtual Electrochemistry Lab")
     st.write("Department: CSE Cybersecurity")
     st.write("Institution: SRM Institute of Science and Technology")
-    st.write("Developed by: Two Student Team Members")
+    st.write("Developed by: Akshitha .A & Vishnupriya .T.S")
 
 st.divider()
 st.caption("E-CELL | Virtual Electrochemistry Laboratory | 2026")
